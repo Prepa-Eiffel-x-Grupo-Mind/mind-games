@@ -1,0 +1,12 @@
+html,
+body {
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  background-color: #001414;
+  font-family: Monserrat-Regular, Arial, Helvetica, sans-serif;
+}
